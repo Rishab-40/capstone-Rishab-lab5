@@ -25,4 +25,5 @@ A responsive static website for a payments company, built with only HTML5 and CS
 1. Download or clone this repository.
 2. Open `index.html` in any browser (internet needed for the hero image).
 
-GitHub Pages link (optional): 
+GitHub Pages link:https://rishab-40.github.io/capstone-Rishab-lab5/
+
